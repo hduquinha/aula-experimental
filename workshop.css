@@ -7,8 +7,8 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{min-height:100vh;background:#04181e;color:#fff;font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 
-/* foto do palco com o véu escuro da home */
-.backdrop{position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,24,30,.9),rgba(4,24,30,.72)),url(/img/palco.webp) center/cover}
+/* fachada da escola, mais escura atrás do texto */
+.backdrop{position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,24,30,.88),rgba(4,24,30,.55)),url(/img/escola.jpg) center 45%/cover}
 
 .wrap{width:min(1240px,100% - 48px);margin:0 auto}
 .top{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line)}
@@ -60,9 +60,16 @@ h1 span{display:block;color:var(--aqua)}
 .success-block h3{font-size:1.5rem;margin-bottom:10px}
 .success-block p{color:var(--muted)}
 
+.school{padding-bottom:72px}
+.school h2{font-size:1.7rem;margin-bottom:20px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+
 @media(max-width:960px){
-  .backdrop{background:linear-gradient(rgba(4,24,30,.82),rgba(4,24,30,.9)),url(/img/palco.webp) 70% center/cover}
+  .backdrop{background:linear-gradient(rgba(4,24,30,.7),rgba(4,24,30,.9)),url(/img/escola.jpg) center/cover}
   .hero{grid-template-columns:minmax(0,1fr);gap:32px;padding:28px 0 40px;max-width:560px}
+  .school{max-width:560px;padding-bottom:40px}
+  .photos{grid-template-columns:1fr}
   .intro{position:static}
 }
 @media(max-width:560px){
