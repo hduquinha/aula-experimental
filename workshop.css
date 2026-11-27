@@ -60,16 +60,9 @@ h1 span{display:block;color:var(--aqua)}
 .success-block h3{font-size:1.5rem;margin-bottom:10px}
 .success-block p{color:var(--muted)}
 
-.school{padding-bottom:72px}
-.school h2{font-size:1.7rem;margin-bottom:20px}
-.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
-
 @media(max-width:960px){
   .backdrop{background:linear-gradient(rgba(4,24,30,.7),rgba(4,24,30,.9)),url(/img/escola.jpg) center/cover}
   .hero{grid-template-columns:minmax(0,1fr);gap:32px;padding:28px 0 40px;max-width:560px}
-  .school{max-width:560px;padding-bottom:40px}
-  .photos{grid-template-columns:1fr}
   .intro{position:static}
 }
 @media(max-width:560px){
