@@ -5,16 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Microsoft Clarity (mapa de calor/gravacoes) — ver clarity.js na raiz -->
   <script defer src="/clarity.js"></script>
-  <!-- Pixel da Meta: sem ele a Meta ve o cadastro na landing e nunca o AGENDAMENTO -->
-  <script defer src="/meta-pixel.js"></script>
   <title>Workshop de Oratória e Liderança Emocional · 30 de Novembro</title>
-  <meta name="description" content="Garanta sua vaga no Workshop de Oratória e Liderança Emocional da VOZUP. Segunda-feira, 30 de Novembro · 18h59 às 22h15. Vagas limitadas!" />
+  <meta name="description" content="As vagas para o Workshop VOZUP de 30 de Novembro estão esgotadas. Confira a próxima data." />
 
   <!-- Open Graph / WhatsApp preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vozup-workshop.vercel.app/30-11" />
   <meta property="og:title" content="🎤 Workshop de Oratória e Liderança Emocional · 30 de Novembro" />
-  <meta property="og:description" content="Vagas limitadas! Segunda-feira, 30 de Novembro · 18h59 às 22h15 · Rua Azevedo Soares, 1334 — Tatuapé, SP. Garanta sua vaga agora." />
+  <meta property="og:description" content="As vagas para o Workshop VOZUP de 30 de Novembro estão esgotadas. Confira a próxima data." />
   <meta property="og:image" content="https://vozup-workshop.vercel.app/img/fachada.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:alt" content="Workshop de Oratória e Liderança Emocional — VOZUP" />
@@ -24,7 +22,7 @@
   <!-- Twitter Card (WhatsApp também usa) -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="🎤 Workshop de Oratória e Liderança Emocional · 30 de Novembro" />
-  <meta name="twitter:description" content="Vagas limitadas! Garanta sua vaga agora." />
+  <meta name="twitter:description" content="As vagas estão esgotadas. Confira a próxima data." />
   <meta name="twitter:image" content="https://vozup-workshop.vercel.app/img/fachada.png" />
 
   <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg" />
@@ -44,7 +42,7 @@
   <main class="wrap hero">
     <section class="intro">
       <h1>Workshop de Oratória <span>e Liderança Emocional</span></h1>
-      <p class="lead">Um encontro presencial no Tatuapé para treinar sua comunicação. As vagas são limitadas.</p>
+      <p class="lead">Um encontro presencial no Tatuapé para treinar sua comunicação. As vagas desta data estão esgotadas.</p>
       <ul class="facts">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><div><small>Data</small><strong>Segunda-feira, 30 de Novembro</strong></div></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small>Horário</small><strong>18h59 às 22h15</strong></div></li>
@@ -55,212 +53,19 @@
 
     <div class="card form-wrap">
 
-      <div id="successBlock" class="success-block" role="status" aria-live="polite">
+      <!-- Vagas esgotadas (30/11/2026): formulário removido para ninguém mais se inscrever nesta data. -->
+      <div class="success-block visible" role="status">
         <div class="success-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </div>
-        <h3>Vaga reservada!</h3>
-        <p>Em breve a equipe da VOZUP entrará em contato pelo WhatsApp com todos os detalhes da aula.</p>
+        <h3>Vagas esgotadas</h3>
+        <p>A turma de 30 de Novembro está completa. Garanta sua vaga na próxima data.</p>
+        <a class="btn-submit" href="/08-12/" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Ver a próxima data (08/12)</a>
       </div>
-
-      <div class="form-header">
-        <h2>Garanta sua vaga</h2>
-        <p>Preencha os dados abaixo para confirmar sua presença.</p>
-      </div>
-
-      <form id="regForm" novalidate>
-        <div class="fields">
-          <div class="field">
-            <label for="nome">Nome completo</label>
-            <input id="nome" name="nome" type="text" placeholder="Seu nome completo" autocomplete="name" required />
-            <span class="field-error" data-for="nome"></span>
-          </div>
-
-          <div class="field">
-            <label for="telefone">Telefone / WhatsApp</label>
-            <input id="telefone" name="telefone" type="tel" inputmode="numeric" placeholder="(00) 00000-0000" autocomplete="tel" required />
-            <span class="field-error" data-for="telefone"></span>
-          </div>
-
-          <div class="field">
-            <label for="profissao">Qual sua profissão?</label>
-            <input id="profissao" name="profissao" type="text" placeholder="Ex.: advogada, engenheiro, vendedor..." autocomplete="organization-title" required />
-            <span class="field-error" data-for="profissao"></span>
-          </div>
-
-          <div class="field">
-            <label for="objetivo">Por que você se interessou em desenvolver sua comunicação, oratória e inteligência emocional?</label>
-            <select id="objetivo" name="objetivo" required>
-              <option value="" disabled selected>Selecione uma opção</option>
-              <option value="Quero melhorar minha performance no ambiente de trabalho">Quero melhorar minha performance no ambiente de trabalho</option>
-              <option value="Quero perder o medo de falar em público">Quero perder o medo de falar em público</option>
-              <option value="Quero começar a ministrar palestras e treinamentos">Quero começar a ministrar palestras e treinamentos</option>
-              <option value="Quero destravar para gravar vídeos para a internet">Quero destravar para gravar vídeos para a internet</option>
-              <option value="Quero melhorar meus relacionamentos interpessoais">Quero melhorar meus relacionamentos interpessoais</option>
-              <option value="Quero aumentar minhas habilidades para network">Quero aumentar minhas habilidades para network</option>
-            </select>
-            <span class="field-error" data-for="objetivo"></span>
-          </div>
-
-          <div class="field">
-            <label for="maiorDor">Qual o seu maior desafio em relação à comunicação? <span>(opcional)</span></label>
-            <textarea id="maiorDor" name="maiorDor" rows="3" placeholder="Conte pra gente com suas palavras"></textarea>
-            <span class="field-error" data-for="maiorDor"></span>
-          </div>
-
-          <div class="field">
-            <label for="comoConheceu">Por onde conheceu a gente?</label>
-            <select id="comoConheceu" name="comoConheceu" required>
-              <option value="" disabled selected>Selecione uma opção</option>
-              <option value="Fachada">Fachada</option>
-              <option value="Redes sociais">Redes sociais</option>
-              <option value="Indicação">Indicação</option>
-            </select>
-            <span class="field-error" data-for="comoConheceu"></span>
-          </div>
-
-          <div class="field" id="indicacaoField" hidden>
-            <label for="indicacaoNome">Quem te indicou?</label>
-            <input id="indicacaoNome" name="indicacaoNome" type="text" placeholder="Nome de quem te indicou" />
-            <span class="field-error" data-for="indicacaoNome"></span>
-          </div>
-        </div>
-
-        <button type="submit" class="btn-submit" id="submitBtn">Garantir minha vaga</button>
-
-        <p class="form-note">Seus dados são protegidos. Sem compromisso de pagamento.</p>
-
-        <div class="status-msg" id="statusMsg" role="status" aria-live="polite"></div>
-      </form>
 
     </div>
   </main>
 
-  <script>
-    // A API central grava a inscricao e cria o card no funil do CRM.
-    // Nao usar a API local da landing: ela so tinha fallback e deixava o
-    // cadastro fora da distribuicao comercial quando o Postgres caia.
-    const API_ENDPOINT = 'https://dashboard.escolavozup.com/api/vozup/lead';
-
-    const form       = document.getElementById('regForm');
-    const submitBtn  = document.getElementById('submitBtn');
-    const statusMsg  = document.getElementById('statusMsg');
-    const successBlock = document.getElementById('successBlock');
-
-    document.getElementById('telefone').addEventListener('input', function(){
-      let raw = this.value.replace(/\D+/g,'');
-      // Se vier com o 55 (código do país) na frente, remove so esses 2 dígitos — mantém DDD + número (10 ou 11 dígitos), sem forçar 11.
-      if (raw.length > 11 && raw.startsWith('55')) raw = raw.slice(2);
-      const d = raw.slice(0, 11);
-      if(d.length > 10)      this.value = `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`;
-      else if(d.length > 6)  this.value = `(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}`;
-      else if(d.length > 2)  this.value = `(${d.slice(0,2)}) ${d.slice(2)}`;
-      else                   this.value = d ? `(${d}` : '';
-    });
-
-    const indicacaoField = document.getElementById('indicacaoField');
-    document.getElementById('comoConheceu').addEventListener('change', function(){
-      indicacaoField.hidden = this.value !== 'Indicação';
-      if(indicacaoField.hidden) form.indicacaoNome.value = '';
-    });
-
-    function clearErrors(){
-      form.querySelectorAll('.field-error').forEach(el => el.textContent = '');
-    }
-    function setError(name, msg){
-      const el = form.querySelector(`.field-error[data-for="${name}"]`);
-      if(el) el.textContent = msg;
-    }
-
-    function validate(){
-      clearErrors();
-      let ok = true;
-      const nome = form.nome.value.trim();
-      if(!nome){ setError('nome','Campo obrigatório.'); ok=false; }
-      else if(nome.split(/\s+/).filter(Boolean).length < 2){ setError('nome','Informe seu nome completo.'); ok=false; }
-
-      const digits = form.telefone.value.replace(/\D+/g,'');
-      if(!digits){ setError('telefone','Campo obrigatório.'); ok=false; }
-      else if(digits.length < 10 || digits.length > 11){ setError('telefone','Informe um número válido com DDD.'); ok=false; }
-
-      if(!form.profissao.value.trim()){ setError('profissao','Campo obrigatório.'); ok=false; }
-
-      if(!form.objetivo.value){ setError('objetivo','Selecione uma opção.'); ok=false; }
-
-      const comoConheceu = form.comoConheceu.value;
-      if(!comoConheceu){ setError('comoConheceu','Selecione uma opção.'); ok=false; }
-      else if(comoConheceu === 'Indicação' && !form.indicacaoNome.value.trim()){
-        setError('indicacaoNome','Informe quem te indicou.'); ok=false;
-      }
-      return ok;
-    }
-
-    function toTitleCase(str){
-      const lc = new Set(['da','de','do','das','dos','e','em','na','no','nas','nos']);
-      return str.trim().toLowerCase().split(/\s+/).filter(Boolean)
-        .map((w,i)=>(i>0&&lc.has(w))?w:w[0].toUpperCase()+w.slice(1)).join(' ');
-    }
-
-    function getClientId(){
-      const k='vozup:clientId';
-      let id=sessionStorage.getItem(k);
-      if(!id){ id=crypto.randomUUID?crypto.randomUUID():`id-${Date.now()}-${Math.random().toString(36).slice(2)}`; sessionStorage.setItem(k,id); }
-      return id;
-    }
-
-    form.addEventListener('submit', async e => {
-      e.preventDefault();
-      if(!validate()) return;
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Enviando...';
-      statusMsg.textContent = '';
-
-      const metaEventId = (window.crypto && crypto.randomUUID)
-        ? crypto.randomUUID()
-        : 'vozup-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
-      const payload = {
-        nome: toTitleCase(form.nome.value),
-        telefone: form.telefone.value.replace(/\D+/g,''),
-        profissao: toTitleCase(form.profissao.value),
-        objetivo: form.objetivo.value,
-        maior_desafio_comunicacao: form.maiorDor.value.trim(),
-        como_conheceu: form.comoConheceu.value,
-        indicacao_nome: form.comoConheceu.value === 'Indicação' ? toTitleCase(form.indicacaoNome.value) : '',
-        nome_evento: 'Workshop 30/11/2026',
-        escola: 'VOZUP - Escola de Oratória e Liderança Emocional',
-        modalidade: 'Workshop presencial',
-        valor_aula_exclusiva: '397.00',
-        data: 'Segunda-feira, 30 de Novembro · 18h59',
-        data_treinamento: 'Workshop 30/11/2026',
-        local: 'Rua Azevedo Soares, 1334 - Tatuapé, São Paulo - SP',
-        origem: 'Workshop',
-        clientId: getClientId(),
-        // Mesmo id no navegador e no servidor: e o que impede a Meta de
-        // contar este agendamento duas vezes (ver meta-pixel.js).
-        metaEventId: metaEventId,
-        timestamp: new Date().toISOString(),
-        page: location.href,
-        _final: true
-      };
-
-      try{
-        const res = await fetch(API_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
-        if(!res.ok) throw new Error('Falha');
-        // Só agora: agendamento avisado antes da confirmação seria agendamento que não existe.
-        if(typeof window.vozupTrackAgendamento === 'function') window.vozupTrackAgendamento(metaEventId, payload.nome_evento);
-        form.closest('.form-wrap').querySelector('.form-header').hidden = true;
-        form.hidden = true;
-        successBlock.classList.add('visible');
-        sessionStorage.removeItem('vozup:clientId');
-      } catch(err){
-        console.warn(err);
-        statusMsg.textContent = 'Não foi possível enviar. Tente novamente.';
-        statusMsg.style.color = '#b42318';
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Garantir minha vaga';
-      }
-    });
-  </script>
 
 </body>
 </html>
